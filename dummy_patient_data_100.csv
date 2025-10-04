@@ -1,0 +1,101 @@
+Patient_ID,First_Name,Last_Name,Age,Gender,DOB,Admission_Date,Discharge_Date,Length_of_Stay_days,Department,Doctor,Room,Diagnosis,Medication,BP_Systolic,BP_Diastolic,Heart_Rate_bpm,Notes
+P20250001,James,Murphy,95,Male,1930-06-10,2023-08-17,2023-08-20,3,Infectious Diseases,Dr. A. O'Neill,316A,Type 2 Diabetes,Warfarin,93,65,82,Requires monitoring for vitals.
+P20250002,Amelia,Young,4,Male,2020-12-22,2025-01-03,2025-01-14,11,Gastroenterology,Dr. R. Kelly,401C,Hypovolemia,Insulin (Basal),90,70,109,Discharged with outpatient follow-up.
+P20250003,Mason,Smith,28,Male,1997-04-22,2023-04-05,2023-04-12,7,Infectious Diseases,Dr. L. Walsh,235A,Type 2 Diabetes,Morphine,148,94,70,"Under observation, awaiting imaging results."
+P20250004,Oliver,Clark,38,Other,1986-11-27,2025-06-25,2025-07-09,14,Cardiology,Dr. R. Kelly,123B,Gastroenteritis,Aspirin,127,65,84,"Stable, responding to treatment."
+P20250005,Ava,Davies,59,Female,1965-11-28,2023-06-16,2023-06-22,6,Cardiology,Dr. M. O'Sullivan,411B,Gastroenteritis,Ceftriaxone,158,75,75,"Under observation, awaiting imaging results."
+P20250006,Ava,Davies,82,Other,1942-11-07,2023-08-13,2023-08-24,11,Emergency,Dr. R. Kelly,512C,Fracture - Radius,Azithromycin,141,77,63,Requires monitoring for vitals.
+P20250007,Grace,Thompson,28,Female,1996-11-10,2024-02-10,2024-02-21,11,Respiratory,Dr. M. O'Sullivan,226C,Chest Pain (Non-MI),Salbutamol,144,97,106,Discharged with outpatient follow-up.
+P20250008,Ethan,Smith,66,Male,1959-02-11,2025-02-12,2025-02-13,1,Neurology,Dr. K. Byrne,405A,Type 2 Diabetes,Salbutamol,139,84,114,IV antibiotics started.
+P20250009,Mason,Clark,2,Other,2022-10-22,2023-04-28,2023-05-09,11,Cardiology,Dr. L. Walsh,250,Hypovolemia,Omeprazole,110,89,55,Pain controlled with PRN analgesia.
+P20250010,Mason,Harris,23,Male,2002-01-24,2025-06-10,2025-06-21,11,General Medicine,Dr. H. Taylor,178C,Migraine,Doxycycline,110,94,55,IV antibiotics started.
+P20250011,Emma,Walker,3,Female,2022-08-09,2025-06-18,2025-07-02,14,General Medicine,Dr. S. Murphy,549A,Migraine,Paracetamol,100,91,63,IV antibiotics started.
+P20250012,William,Smith,85,Other,1940-02-25,2023-06-19,2023-06-24,5,General Medicine,Dr. E. Smith,575B,Anemia,Ibuprofen,129,85,102,"Under observation, awaiting imaging results."
+P20250013,Amelia,Lee,16,Male,2009-06-04,2023-03-07,2023-03-13,6,General Medicine,Dr. J. Wilson,401B,Acute Bronchitis,Aspirin,90,64,62,Requires monitoring for vitals.
+P20250014,Oliver,O'Connor,43,Other,1982-09-09,2023-09-01,2023-09-06,5,Respiratory,Dr. J. Wilson,470,Sepsis,Ceftriaxone,121,90,107,Requires monitoring for vitals.
+P20250015,James,Walsh,85,Female,1940-03-19,2024-03-09,2024-03-16,7,Emergency,Dr. A. O'Neill,306C,Chest Pain (Non-MI),Azithromycin,103,75,79,Requires monitoring for vitals.
+P20250016,Ella,Lee,18,Male,2007-03-07,2023-10-13,2023-10-21,8,Urology,Dr. P. Brown,150A,Appendicitis,Metformin,159,60,66,Requires monitoring for vitals.
+P20250017,Lucas,Martin,63,Male,1962-02-16,2025-06-04,2025-06-11,7,Emergency,Dr. E. Smith,299C,Pneumonia,Furosemide,148,78,109,Pain controlled with PRN analgesia.
+P20250018,Ella,Walker,20,Female,2005-07-04,2023-08-11,2023-08-12,1,Orthopedics,Dr. S. Murphy,129A,Stroke - Ischemic,Warfarin,151,92,75,"Stable, responding to treatment."
+P20250019,Amelia,Kelly,24,Other,2001-09-05,2023-03-11,2023-03-22,11,Infectious Diseases,Dr. A. O'Neill,226A,Appendicitis,Prednisone,100,86,95,Discharged with outpatient follow-up.
+P20250020,Henry,Thompson,31,Female,1994-05-30,2023-05-15,2023-05-26,11,Cardiology,Dr. L. Walsh,104,Migraine,Clindamycin,102,64,82,IV antibiotics started.
+P20250021,Mason,Smith,45,Male,1980-09-10,2024-01-14,2024-01-19,5,Surgery,Dr. J. Wilson,413A,Heart Failure,Clindamycin,160,79,68,Requires monitoring for vitals.
+P20250022,Mason,Walsh,14,Male,2010-12-29,2023-10-06,2023-10-11,5,General Medicine,Dr. L. Walsh,451C,Back Pain,Ceftriaxone,154,91,87,"Stable, responding to treatment."
+P20250023,Oliver,Martin,36,Male,1989-09-21,2023-12-08,2023-12-21,13,Gastroenterology,Dr. K. Byrne,382,Asthma Exacerbation,Omeprazole,91,67,64,Pain controlled with PRN analgesia.
+P20250024,William,Clark,5,Other,2020-03-30,2024-07-19,2024-07-22,3,Surgery,Dr. S. Murphy,286A,COPD Exacerbation,Salbutamol,135,73,86,Pain controlled with PRN analgesia.
+P20250025,James,Roberts,72,Other,1953-03-28,2025-02-06,2025-02-09,3,Neurology,Dr. K. Byrne,112B,Appendicitis,Furosemide,132,86,86,Discharged with outpatient follow-up.
+P20250026,Lucas,Walsh,49,Female,1976-09-27,2023-08-16,2023-08-20,4,General Medicine,Dr. M. O'Sullivan,214A,Chest Pain (Non-MI),Morphine,114,85,97,Discharged with outpatient follow-up.
+P20250027,Oliver,Davies,45,Other,1979-11-22,2024-02-14,2024-02-25,11,Cardiology,Dr. S. Murphy,549C,Hypovolemia,Enoxaparin,112,97,88,"Stable, responding to treatment."
+P20250028,James,Young,56,Other,1969-04-25,2025-03-16,2025-03-22,6,Cardiology,Dr. J. Wilson,297B,COPD Exacerbation,Ibuprofen,122,62,110,"Stable, responding to treatment."
+P20250029,Amelia,Clark,88,Male,1936-11-17,2024-01-08,2024-01-15,7,Orthopedics,Dr. H. Taylor,439A,Hypertension,Enoxaparin,128,92,94,Pain controlled with PRN analgesia.
+P20250030,Isla,Thompson,52,Female,1972-10-26,2024-07-21,2024-07-24,3,Respiratory,Dr. E. Smith,415C,Urinary Tract Infection,Insulin (Basal),141,95,55,Discharged with outpatient follow-up.
+P20250031,Logan,Wilson,56,Other,1968-12-26,2024-11-01,2024-11-07,6,General Medicine,Dr. P. Brown,361,Chest Pain (Non-MI),Clindamycin,111,65,91,IV antibiotics started.
+P20250032,Chloe,Thompson,12,Other,2013-06-09,2023-11-14,2023-11-18,4,Emergency,Dr. S. Murphy,225,Urinary Tract Infection,Salbutamol,99,89,108,Pain controlled with PRN analgesia.
+P20250033,Grace,Wilson,92,Female,1932-11-05,2024-05-21,2024-05-28,7,Cardiology,Dr. S. Murphy,498,Appendicitis,Salbutamol,118,71,114,"Stable, responding to treatment."
+P20250034,Ella,Taylor,16,Male,2009-02-17,2025-03-31,2025-04-08,8,Orthopedics,Dr. H. Taylor,586,Anemia,Warfarin,154,87,112,Requires monitoring for vitals.
+P20250035,Sophia,Lee,34,Other,1991-06-09,2023-10-11,2023-10-24,13,Surgery,Dr. R. Kelly,325A,Anemia,Ciprofloxacin,126,75,89,Discharged with outpatient follow-up.
+P20250036,Emma,Clark,11,Male,2014-07-29,2023-08-25,2023-09-01,7,Neurology,Dr. A. O'Neill,308C,Asthma Exacerbation,Ceftriaxone,159,89,108,"Stable, responding to treatment."
+P20250037,Henry,Martin,50,Other,1974-12-22,2023-01-21,2023-02-04,14,Emergency,Dr. P. Brown,582C,Stroke - Ischemic,Prednisone,128,84,108,IV antibiotics started.
+P20250038,Ella,Young,29,Male,1996-02-05,2023-10-07,2023-10-14,7,Orthopedics,Dr. E. Smith,442,Sepsis,Amoxicillin,111,89,71,IV antibiotics started.
+P20250039,Ella,Murphy,51,Other,1973-12-18,2024-11-09,2024-11-10,1,Gastroenterology,Dr. K. Byrne,193A,Hypertension,Insulin (Basal),123,84,96,Requires monitoring for vitals.
+P20250040,Mia,Thompson,44,Female,1981-04-04,2025-02-09,2025-02-23,14,Gastroenterology,Dr. A. O'Neill,109A,COPD Exacerbation,Omeprazole,134,74,63,Pain controlled with PRN analgesia.
+P20250041,Noah,Murphy,32,Male,1993-07-02,2024-09-28,2024-10-01,3,Cardiology,Dr. P. Brown,388B,Appendicitis,Salbutamol,149,76,102,Requires monitoring for vitals.
+P20250042,Chloe,Young,92,Male,1933-08-30,2025-09-14,2025-09-19,5,Surgery,Dr. S. Murphy,394,Type 2 Diabetes,Aspirin,140,72,64,IV antibiotics started.
+P20250043,Ethan,Walsh,90,Other,1935-05-26,2024-09-06,2024-09-19,13,Orthopedics,Dr. S. Murphy,372,Type 2 Diabetes,Aspirin,137,64,119,Pain controlled with PRN analgesia.
+P20250044,Emma,Murphy,54,Male,1971-02-10,2024-03-19,2024-03-25,6,Respiratory,Dr. E. Smith,475C,Chest Pain (Non-MI),Salbutamol,158,90,114,"Under observation, awaiting imaging results."
+P20250045,Grace,Davies,42,Male,1983-06-12,2023-10-13,2023-10-21,8,Infectious Diseases,Dr. H. Taylor,442,Appendicitis,Clindamycin,133,61,118,Discharged with outpatient follow-up.
+P20250046,Lucas,Walker,28,Female,1997-04-13,2023-12-15,2023-12-20,5,Emergency,Dr. J. Wilson,364B,Back Pain,Omeprazole,100,75,107,"Under observation, awaiting imaging results."
+P20250047,Ella,Taylor,89,Other,1936-02-26,2024-12-29,2025-01-06,8,Surgery,Dr. A. O'Neill,213,Chest Pain (Non-MI),Amoxicillin,121,79,102,"Under observation, awaiting imaging results."
+P20250048,Ella,Harris,45,Other,1980-03-12,2024-07-17,2024-07-23,6,Surgery,Dr. M. O'Sullivan,228B,Gastroenteritis,Clindamycin,105,72,95,"Stable, responding to treatment."
+P20250049,Ella,Brown,25,Other,2000-06-22,2024-05-10,2024-05-15,5,Surgery,Dr. H. Taylor,151B,Stroke - Ischemic,Doxycycline,127,74,101,Requires monitoring for vitals.
+P20250050,Logan,Murphy,91,Male,1934-01-27,2023-10-08,2023-10-09,1,Respiratory,Dr. M. O'Sullivan,426,Pneumonia,Warfarin,103,60,91,"Under observation, awaiting imaging results."
+P20250051,Sophia,Lee,44,Male,1981-07-13,2023-09-16,2023-09-30,14,Neurology,Dr. A. O'Neill,351A,Sepsis,Lisinopril,96,69,74,IV antibiotics started.
+P20250052,Logan,Kelly,32,Other,1993-08-13,2025-02-21,2025-02-28,7,General Medicine,Dr. H. Taylor,497,Back Pain,Ibuprofen,147,88,93,IV antibiotics started.
+P20250053,Isla,Evans,73,Male,1951-12-10,2024-09-16,2024-09-28,12,Surgery,Dr. R. Kelly,438A,Type 2 Diabetes,Ceftriaxone,110,75,77,IV antibiotics started.
+P20250054,Oliver,Brown,1,Female,2024-03-09,2024-12-06,2024-12-16,10,General Medicine,Dr. S. Murphy,247C,Sepsis,Atorvastatin,148,64,84,Discharged with outpatient follow-up.
+P20250055,Grace,Wilson,55,Other,1970-08-21,2023-08-19,2023-08-30,11,Cardiology,Dr. K. Byrne,130B,Asthma Exacerbation,Omeprazole,129,98,91,"Under observation, awaiting imaging results."
+P20250056,James,Lee,89,Other,1936-05-24,2024-02-17,2024-02-22,5,Gastroenterology,Dr. P. Brown,141A,Anemia,Warfarin,145,80,87,"Stable, responding to treatment."
+P20250057,Oliver,Taylor,87,Other,1938-01-05,2025-08-31,2025-09-01,1,Respiratory,Dr. S. Murphy,340,Cellulitis,Aspirin,125,71,110,Pain controlled with PRN analgesia.
+P20250058,Sophia,Kelly,61,Female,1964-04-24,2023-12-08,2023-12-14,6,Neurology,Dr. L. Walsh,455,Type 2 Diabetes,Furosemide,126,85,59,"Under observation, awaiting imaging results."
+P20250059,Oliver,Thompson,33,Male,1992-04-30,2025-09-20,2025-10-03,13,Urology,Dr. S. Murphy,336,Cholecystitis,Doxycycline,96,72,101,IV antibiotics started.
+P20250060,Sophia,Lee,7,Female,2018-06-24,2024-07-16,2024-07-19,3,Cardiology,Dr. P. Brown,114B,Migraine,Clindamycin,110,79,56,IV antibiotics started.
+P20250061,Isla,Kelly,29,Female,1996-08-14,2025-08-27,2025-08-29,2,Urology,Dr. M. O'Sullivan,461C,Asthma Exacerbation,Ciprofloxacin,143,90,115,Requires monitoring for vitals.
+P20250062,Mia,Clark,19,Male,2006-03-27,2025-08-01,2025-08-11,10,Surgery,Dr. A. O'Neill,495,Anemia,Salbutamol,133,92,89,"Stable, responding to treatment."
+P20250063,Logan,Evans,76,Other,1948-12-31,2024-05-16,2024-05-30,14,Gastroenterology,Dr. J. Wilson,276C,Asthma Exacerbation,Clindamycin,160,94,103,"Under observation, awaiting imaging results."
+P20250064,Emma,Wilson,90,Other,1935-06-27,2024-01-28,2024-02-01,4,Gastroenterology,Dr. L. Walsh,461,COPD Exacerbation,Azithromycin,139,69,118,"Stable, responding to treatment."
+P20250065,William,Harris,76,Male,1949-05-07,2025-06-14,2025-06-28,14,Gastroenterology,Dr. J. Wilson,107B,Chest Pain (Non-MI),Lisinopril,142,69,64,"Under observation, awaiting imaging results."
+P20250066,Mason,Thompson,80,Female,1944-11-04,2024-10-27,2024-10-29,2,Orthopedics,Dr. E. Smith,420,Fracture - Radius,Warfarin,159,62,63,Requires monitoring for vitals.
+P20250067,Logan,Taylor,12,Male,2013-02-27,2025-02-17,2025-02-28,11,Surgery,Dr. K. Byrne,562A,Type 2 Diabetes,Clindamycin,95,80,62,Discharged with outpatient follow-up.
+P20250068,Olivia,Roberts,56,Male,1969-08-05,2024-06-27,2024-07-04,7,Respiratory,Dr. K. Byrne,140,Stroke - Ischemic,Furosemide,120,91,73,Requires monitoring for vitals.
+P20250069,Mia,Davies,59,Other,1966-06-11,2023-01-10,2023-01-23,13,Respiratory,Dr. J. Wilson,137,Chest Pain (Non-MI),Atorvastatin,134,97,93,Pain controlled with PRN analgesia.
+P20250070,Isla,Davies,59,Male,1966-05-18,2024-01-29,2024-02-12,14,Neurology,Dr. R. Kelly,392C,Sepsis,Lisinopril,127,78,57,Pain controlled with PRN analgesia.
+P20250071,Ava,Davies,2,Other,2022-12-20,2025-03-07,2025-03-19,12,Surgery,Dr. P. Brown,497B,Pneumonia,Ibuprofen,135,74,79,IV antibiotics started.
+P20250072,Mason,Smith,81,Other,1944-09-05,2024-10-23,2024-10-24,1,Infectious Diseases,Dr. S. Murphy,286B,Migraine,Clindamycin,101,78,96,Pain controlled with PRN analgesia.
+P20250073,Isla,Brown,26,Other,1999-08-05,2025-06-16,2025-06-22,6,Respiratory,Dr. M. O'Sullivan,231,Anemia,Doxycycline,127,81,69,"Under observation, awaiting imaging results."
+P20250074,Oliver,Smith,29,Other,1995-10-31,2024-11-21,2024-11-28,7,Neurology,Dr. A. O'Neill,107C,Hypovolemia,Morphine,158,67,113,Discharged with outpatient follow-up.
+P20250075,Mason,Lewis,49,Female,1975-11-25,2023-04-21,2023-05-02,11,Infectious Diseases,Dr. S. Murphy,552C,Appendicitis,Ciprofloxacin,118,64,114,Pain controlled with PRN analgesia.
+P20250076,Logan,Martin,15,Male,2010-07-29,2025-08-26,2025-08-27,1,Cardiology,Dr. A. O'Neill,220B,Migraine,Ciprofloxacin,139,89,102,Pain controlled with PRN analgesia.
+P20250077,Ella,Martin,76,Female,1949-08-05,2024-11-01,2024-11-03,2,Surgery,Dr. E. Smith,116C,Sepsis,Ibuprofen,117,88,111,Requires monitoring for vitals.
+P20250078,Olivia,Walsh,88,Other,1937-04-21,2025-07-12,2025-07-23,11,Surgery,Dr. E. Smith,197A,Gastroenteritis,Azithromycin,148,65,82,Pain controlled with PRN analgesia.
+P20250079,Chloe,Murphy,7,Male,2018-04-19,2023-05-09,2023-05-22,13,Urology,Dr. A. O'Neill,206B,Stroke - Ischemic,Ceftriaxone,119,81,73,IV antibiotics started.
+P20250080,Liam,Davies,19,Other,2006-08-04,2023-09-14,2023-09-27,13,Respiratory,Dr. S. Murphy,107C,Heart Failure,Lisinopril,120,97,96,"Stable, responding to treatment."
+P20250081,Lucas,Davies,7,Other,2018-08-03,2024-03-07,2024-03-16,9,Gastroenterology,Dr. P. Brown,498C,Type 2 Diabetes,Metformin,155,97,68,"Under observation, awaiting imaging results."
+P20250082,Amelia,Taylor,79,Other,1946-10-02,2025-03-13,2025-03-27,14,Emergency,Dr. P. Brown,131,Anemia,Atorvastatin,141,87,68,"Under observation, awaiting imaging results."
+P20250083,Mia,Kelly,11,Other,2014-04-26,2023-06-01,2023-06-03,2,Infectious Diseases,Dr. H. Taylor,380C,Asthma Exacerbation,Omeprazole,138,98,92,"Under observation, awaiting imaging results."
+P20250084,Amelia,Young,56,Other,1969-08-29,2023-04-28,2023-05-12,14,Gastroenterology,Dr. E. Smith,554B,Hypovolemia,Ceftriaxone,142,81,113,"Under observation, awaiting imaging results."
+P20250085,Isla,Walsh,41,Female,1984-03-10,2024-11-12,2024-11-17,5,Cardiology,Dr. P. Brown,146A,Gastroenteritis,Salbutamol,101,87,67,Pain controlled with PRN analgesia.
+P20250086,Olivia,Smith,72,Other,1953-09-22,2025-09-06,2025-09-15,9,Neurology,Dr. A. O'Neill,281,Hypovolemia,Enoxaparin,96,78,94,Discharged with outpatient follow-up.
+P20250087,James,Lewis,65,Male,1960-07-04,2024-11-03,2024-11-11,8,Urology,Dr. L. Walsh,288A,Appendicitis,Lisinopril,125,96,83,"Under observation, awaiting imaging results."
+P20250088,Ella,Young,79,Other,1945-11-13,2024-07-24,2024-07-25,1,Respiratory,Dr. S. Murphy,239C,Back Pain,Omeprazole,133,82,55,Requires monitoring for vitals.
+P20250089,William,Lewis,85,Male,1940-04-03,2023-05-26,2023-06-07,12,General Medicine,Dr. J. Wilson,292,Acute Bronchitis,Metformin,148,81,75,Discharged with outpatient follow-up.
+P20250090,Logan,Thompson,73,Male,1951-12-22,2025-06-23,2025-06-24,1,Emergency,Dr. H. Taylor,445A,Asthma Exacerbation,Furosemide,124,88,109,"Under observation, awaiting imaging results."
+P20250091,Chloe,Lee,54,Male,1971-06-01,2025-02-12,2025-02-21,9,Cardiology,Dr. E. Smith,245,Type 2 Diabetes,Morphine,157,79,60,Requires monitoring for vitals.
+P20250092,Ava,Young,8,Male,2017-10-03,2023-11-05,2023-11-09,4,Orthopedics,Dr. M. O'Sullivan,161A,Asthma Exacerbation,Omeprazole,153,87,77,Requires monitoring for vitals.
+P20250093,Ava,Clark,91,Other,1934-07-02,2024-07-26,2024-08-09,14,Emergency,Dr. E. Smith,323A,Gastroenteritis,Metformin,148,64,95,IV antibiotics started.
+P20250094,Isla,Lewis,52,Other,1972-10-19,2024-03-03,2024-03-08,5,Orthopedics,Dr. S. Murphy,187,Type 2 Diabetes,Prednisone,136,65,110,"Stable, responding to treatment."
+P20250095,Ethan,Martin,76,Other,1949-04-01,2023-03-22,2023-03-29,7,Orthopedics,Dr. R. Kelly,498B,Migraine,Enoxaparin,99,92,69,IV antibiotics started.
+P20250096,Amelia,Wilson,45,Other,1980-04-19,2025-09-08,2025-09-22,14,Respiratory,Dr. A. O'Neill,231B,Asthma Exacerbation,Paracetamol,112,98,74,Pain controlled with PRN analgesia.
+P20250097,Oliver,Brown,81,Female,1944-02-15,2025-02-11,2025-02-21,10,Infectious Diseases,Dr. H. Taylor,265C,Stroke - Ischemic,Clindamycin,109,88,63,"Under observation, awaiting imaging results."
+P20250098,Mia,Evans,36,Male,1988-12-15,2023-12-27,2024-01-05,9,Gastroenterology,Dr. P. Brown,119A,Hypertension,Atorvastatin,137,78,64,Pain controlled with PRN analgesia.
+P20250099,Oliver,Young,77,Female,1948-02-07,2024-04-18,2024-04-28,10,Infectious Diseases,Dr. P. Brown,433B,Hypovolemia,Azithromycin,131,98,115,IV antibiotics started.
+P20250100,William,O'Connor,58,Female,1967-08-28,2025-10-02,2025-10-14,12,Emergency,Dr. K. Byrne,226,Hypertension,Doxycycline,146,93,75,Discharged with outpatient follow-up.
